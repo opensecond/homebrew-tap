@@ -19,4 +19,4 @@ brew install opensecond-memory
 
 - `opensecond-memory` — Standalone local-first AI agent memory and MCP server ([`opensecond/memory`](https://github.com/opensecond/memory)).
 
-The formula is currently pinned to the `v0.1.0` source tarball (building with `cargo`). Prebuilt release tarball URLs and SHA-256 checksums can be stamped from `SHA256SUMS.txt` once release assets publish using `scripts/update-homebrew-formula.py` in `opensecond/memory`.
+The formula installs prebuilt `v0.1.0` binaries for macOS (Apple Silicon & Intel) and Linux (arm64 & x64) with SHA-256 verification and no Rust/Cargo build requirement. Checksums are stamped from release `SHA256SUMS.txt` using `scripts/update-homebrew-formula.py` in `opensecond/memory`.
