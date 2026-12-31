@@ -1,30 +1,30 @@
 class OpensecondMemory < Formula
   desc "Standalone local-first AI agent memory and MCP server"
   homepage "https://github.com/opensecond/memory"
-  version "0.2.1"
+  version "0.2.2"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/opensecond/memory/releases/download/v0.2.1/opensecond-memory-v0.2.1-aarch64-apple-darwin.tar.gz"
-      sha256 "78020e63133cd2c75fbf0f1f884be9addbc203dc9770d628719fb25ea38450cf"
+      url "https://github.com/opensecond/memory/releases/download/v0.2.2/opensecond-memory-v0.2.2-aarch64-apple-darwin.tar.gz"
+      sha256 "f5eb007199a3bcf8a4f763b37e71aeb7c52fda9a23ce39c9c7f521e0b02272e1"
     end
 
     on_intel do
-      url "https://github.com/opensecond/memory/releases/download/v0.2.1/opensecond-memory-v0.2.1-x86_64-apple-darwin.tar.gz"
-      sha256 "1eccaa7caeb0f216050854b24ed55f26e5db2592329f5b09db9dcc4b89a73cfb"
+      url "https://github.com/opensecond/memory/releases/download/v0.2.2/opensecond-memory-v0.2.2-x86_64-apple-darwin.tar.gz"
+      sha256 "f6207316bf6d47a6521324c7ab4b012f151ffb28f5fdca771b836ec0e89dee8f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/opensecond/memory/releases/download/v0.2.1/opensecond-memory-v0.2.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e9454ca82f64d59abb97c5806ebad2bfe4568e084683cae1f3ab0549c1a3c551"
+      url "https://github.com/opensecond/memory/releases/download/v0.2.2/opensecond-memory-v0.2.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "16f74153f7313840f3f1b0928532a055b11f03becd64af948a42b14d0f9628c0"
     end
 
     on_intel do
-      url "https://github.com/opensecond/memory/releases/download/v0.2.1/opensecond-memory-v0.2.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4a8c32b5dc1224fe2aae932662dae493113ecde17c09d3e4f89aa55cbdbd380c"
+      url "https://github.com/opensecond/memory/releases/download/v0.2.2/opensecond-memory-v0.2.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "777815b3be4423da706fb6e0a43d17669705622d5cbdf7ab6769053b688ebaec"
     end
   end
 
