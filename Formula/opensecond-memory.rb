@@ -1,30 +1,30 @@
 class OpensecondMemory < Formula
   desc "Standalone local-first AI agent memory and MCP server"
   homepage "https://github.com/opensecond/memory"
-  version "0.2.0"
+  version "0.2.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/opensecond/memory/releases/download/v0.2.0/opensecond-memory-v0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "e60a7fa18645d8953ec8653a5543d80fdd0348196f24dab3afc879bfcb742617"
+      url "https://github.com/opensecond/memory/releases/download/v0.2.1/opensecond-memory-v0.2.1-aarch64-apple-darwin.tar.gz"
+      sha256 "78020e63133cd2c75fbf0f1f884be9addbc203dc9770d628719fb25ea38450cf"
     end
 
     on_intel do
-      url "https://github.com/opensecond/memory/releases/download/v0.2.0/opensecond-memory-v0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "ba12765a8e61384507f00a5bb2d31cc6b0bb90ed323a6b2cee21a78e66289dca"
+      url "https://github.com/opensecond/memory/releases/download/v0.2.1/opensecond-memory-v0.2.1-x86_64-apple-darwin.tar.gz"
+      sha256 "1eccaa7caeb0f216050854b24ed55f26e5db2592329f5b09db9dcc4b89a73cfb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/opensecond/memory/releases/download/v0.2.0/opensecond-memory-v0.2.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "10115cc4cfb53439b58e20bcaa2197d4a35c61861e1d3385cd88d5d2f77417a4"
+      url "https://github.com/opensecond/memory/releases/download/v0.2.1/opensecond-memory-v0.2.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e9454ca82f64d59abb97c5806ebad2bfe4568e084683cae1f3ab0549c1a3c551"
     end
 
     on_intel do
-      url "https://github.com/opensecond/memory/releases/download/v0.2.0/opensecond-memory-v0.2.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8d9dea1b412ab1ae8b3da14b8e26344f01b3174ca2e9f2b3b391c14155163f05"
+      url "https://github.com/opensecond/memory/releases/download/v0.2.1/opensecond-memory-v0.2.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4a8c32b5dc1224fe2aae932662dae493113ecde17c09d3e4f89aa55cbdbd380c"
     end
   end
 
